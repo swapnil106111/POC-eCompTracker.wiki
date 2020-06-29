@@ -17,4 +17,7 @@ Install docker-compose:
 
 `pip install -U docker-compose`
 
+If everything installs successfully then run below commands:
+
+
 

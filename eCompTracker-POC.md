@@ -35,3 +35,5 @@ If everything installs successfully then run below commands:
 Access url on chrome:
 
 `localhost:8000`
+
+If you are facing any issue in creating superuser then go to django container.

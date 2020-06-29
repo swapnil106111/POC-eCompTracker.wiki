@@ -6,4 +6,9 @@ Installation steps for ubuntu:
 
 `sudo apt-get install docker.io`
 
+To check version of installed docker:
+
+`sudo docker --version`
+
+
 For more information, you can go here [https://docs.docker.com/get-docker/](Docker)

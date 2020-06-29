@@ -21,4 +21,6 @@ If everything installs successfully then run below commands:
 
 `git clone https://github.com/swapnil106111/POC-eCompTracker.git`
 
+`cd POC-eCompTracker`
+
 

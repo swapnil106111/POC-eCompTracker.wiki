@@ -16,10 +16,6 @@ To start the docker service:
 `sudo service docker start`
 
 
-Access url on chrome:
-
-`localhost:8000`
-
 For more information, you can go here [https://docs.docker.com/get-docker/](Docker)
 
 Install docker-compose:
@@ -36,3 +32,6 @@ If everything installs successfully then run below commands:
 
 `sudo docker-compose up`
 
+Access url on chrome:
+
+`localhost:8000`

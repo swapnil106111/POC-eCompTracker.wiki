@@ -28,5 +28,7 @@ If everything installs successfully then run below commands:
 
 `cd POC-eCompTracker`
 
-``
+`sudo docker build .`
+
+'sudo docker-compose up'
 

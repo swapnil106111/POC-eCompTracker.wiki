@@ -30,5 +30,5 @@ If everything installs successfully then run below commands:
 
 `sudo docker build .`
 
-'sudo docker-compose up'
+`sudo docker-compose up`
 

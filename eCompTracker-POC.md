@@ -12,3 +12,9 @@ To check version of installed docker:
 
 
 For more information, you can go here [https://docs.docker.com/get-docker/](Docker)
+
+Install docker-compose:
+
+`pip install -U docker-compose`
+
+

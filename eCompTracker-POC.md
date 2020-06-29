@@ -6,9 +6,14 @@ Installation steps for ubuntu:
 
 `sudo apt-get install docker.io`
 
+
 To check version of installed docker:
 
 `sudo docker --version`
+
+To start the docker service:
+
+`sudo service docker start`
 
 
 For more information, you can go here [https://docs.docker.com/get-docker/](Docker)
@@ -23,4 +28,5 @@ If everything installs successfully then run below commands:
 
 `cd POC-eCompTracker`
 
+``
 
